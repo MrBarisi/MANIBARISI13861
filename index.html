@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آموزش نوین با هوش مصنوعی</title>
+<meta name="theme-color" content="#0a0816">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧠%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#profile"><b class="nv">NV</b><span><strong>آموزش نوین با هوش مصنوعی</strong><small>یادگیری هوشمند، آینده روشن‌تر</small></span></a>
+  <label class="search"><span aria-hidden="true">🔍</span><input type="search" placeholder="جستجو در سایت..." aria-label="جستجو"></label>
+  <button class="ibtn mag" data-toast="اعلان جدیدی نداری" aria-label="اعلان‌ها">🔔<i class="dot"></i></button>
+  <button class="ibtn mag" id="theme" aria-label="تغییر تم">🌙</button>
+</header>
+
+<aside class="side">
+  <nav>
+    <a href="#profile" data-p="profile"><i>🏠</i><span>پروفایل</span></a>
+    <a href="#courses" data-p="courses"><i>▶️</i><span>دوره‌ها</span></a>
+    <a href="#university" data-p="university"><i>🏛️</i><span>دانشگاه با هوش مصنوعی</span></a>
+    <a href="#checklist" data-p="checklist"><i>✅</i><span>چک لیست</span></a>
+    <a href="#ai" data-p="ai"><i>🤖</i><span>AI</span></a>
+  </nav>
+  <div class="sx">
+    <button data-toast="تنظیمات به‌زودی"><i>⚙️</i><span>تنظیمات</span></button>
+    <button data-toast="پشتیبانی به‌زودی"><i>🎧</i><span>راهنما و پشتیبانی</span></button>
+    <button data-toast="خروج به‌زودی"><i>🚪</i><span>خروج از حساب</span></button>
+  </div>
+  <div class="brain"><b>🧠</b><span>آینده از اینجا شروع می‌شود...</span></div>
+</aside>
+
+<main>
+<section class="page" id="page-profile" data-title="پروفایل">
+  <div class="banner card" data-tilt>
+    <svg class="mount" viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1b5e"/><stop offset=".7" stop-color="#c2562e"/></linearGradient></defs><rect width="600" height="160" fill="url(#sk)"/><circle cx="90" cy="95" r="34" fill="#ffb347" opacity=".5"/><path d="M0 160V120l60-30 40 22 70-52 60 45 50-28 90 55 80-35 70 40 80-30v53z" fill="#120b2b"/></svg>
+    <div class="quote"><p>“هر روز یک قدم به نسخه بهتر خودت نزدیک‌تر شو”</p><small>توسعه فردی، کلید موفقیت است</small></div>
+    <div class="who"><div><h1>مانی پاریسی <span class="crown">👑</span></h1><em class="chip">کاربر ویژه</em><small>عضو از ۲۵ آبان ۱۴۰۴</small></div><div class="avatar"><span>م</span></div></div>
+  </div>
+
+  <div class="stats">
+    <div class="card" data-tilt><i class="ico">🔥</i><div><b data-count="78">۰</b><span>روز فعالیت متوالی</span></div></div>
+    <div class="card" data-tilt><i class="ico">📈</i><div><b data-count="2450">۰</b><span>امتیاز کل</span></div></div>
+    <div class="card" data-tilt><i class="ico">🏆</i><div><b>رتبه <span data-count="1234">۰</span></b><span>در بین کاربران</span></div></div>
+    <div class="card" data-tilt><i class="ico">🎓</i><div><b data-count="12">۰</b><span>دوره گذرانده شده</span></div></div>
+  </div>
+
+  <div class="g3">
+    <div class="card" data-tilt>
+      <h2>👑 رتبه‌بندی برترین کاربران</h2>
+      <div class="tabs" data-for="board"><button data-k="w" class="on">هفتگی</button><button data-k="m">ماهانه</button><button data-k="a">همه‌زمانی</button></div>
+      <ol class="board" id="board"></ol>
+    </div>
+    <div class="card lvl" data-tilt>
+      <h2>🛡️ سطح کاربری</h2>
+      <canvas id="hex" width="400" height="400" aria-label="نشان سه‌بعدی سطح ۸"></canvas>
+      <div class="lv-t">سطح ۸</div>
+      <p>تا سطح بعدی: <b>۷۵۰ امتیاز</b> باقی‌مانده</p>
+      <div class="bar"><i style="--w:25%"></i></div><small>۱٬۰۰۰ / ۲۵۰</small>
+    </div>
+    <div class="card ringc" data-tilt>
+      <h2>📊 پیشرفت کلی</h2>
+      <svg viewBox="0 0 120 120" class="ring" role="img" aria-label="۶۵ درصد"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><circle cx="60" cy="60" r="52" class="rt"/><circle cx="60" cy="60" r="52" class="rf" id="rf"/></svg>
+      <div class="rn"><span data-count="65">۰</span>٪</div>
+      <p>آفرین! مسیر یادگیری‌ات عالیه.</p>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card" data-tilt>
+      <h2>🕒 فعالیت‌های اخیر</h2>
+      <ul class="acts">
+        <li><i class="ico s">▶️</i><span>دوره مقدماتی هوش مصنوعی را مشاهده کردید</span><small>۲ ساعت پیش</small></li>
+        <li><i class="ico s">✅</i><span>به چک لیست مطالعه امروز اضافه کردید</span><small>۴ ساعت پیش</small></li>
+        <li><i class="ico s">💬</i><span>با دستیار هوشمند یک گفتگو داشتید</span><small>۵ ساعت پیش</small></li>
+      </ul>
+    </div>
+    <div class="card" data-tilt>
+      <h2>📶 آمار یادگیری شما</h2>
+      <div class="tabs" data-for="chart"><button data-k="w" class="on">هفته</button><button data-k="m">ماه</button><button data-k="y">سال</button></div>
+      <svg id="chart" viewBox="0 0 400 140" role="img" aria-label="نمودار یادگیری"></svg>
+    </div>
+  </div>
+  <p class="note">همهٔ اطلاعات این صفحه نمونه است.</p>
+</section>
+
+<section class="page build" id="page-courses" data-title="دوره‌ها" hidden><h1>دوره‌ها</h1><p class="wip card"><i>🚧</i>در حال ساخت</p></section>
+<section class="page build" id="page-university" data-title="دانشگاه با هوش مصنوعی" hidden><h1>دانشگاه با هوش مصنوعی</h1><p class="wip card"><i>🚧</i>در حال ساخت</p></section>
+<section class="page build" id="page-checklist" data-title="چک لیست" hidden><h1>چک لیست</h1><p class="wip card"><i>🚧</i>در حال ساخت</p></section>
+
+<section class="page chat-page" id="page-ai" data-title="AI" hidden>
+  <div class="chat card">
+    <div class="chat-top"><button class="btn mag" id="startBtn" type="button">شروع</button><button class="btn ghost mag" id="keyBtn" type="button">کلید</button><span class="ctx" id="ctx">هنوز مهارتی انتخاب نشده</span></div>
+    <div class="msgs" id="msgs" role="log" aria-live="polite"><div class="m bot">سلام! برای شروع، روی «شروع» بزن و مهارتی را که می‌خواهی تمرین کنی انتخاب کن.</div></div>
+    <form class="chat-line" id="chatForm" autocomplete="off"><input id="chatInput" type="text" placeholder="پیامت را بنویس..." aria-label="پیام"><button class="btn mag" type="submit">ارسال</button></form>
+  </div>
+  <dialog id="startDlg" aria-labelledby="dlgTitle">
+    <form method="dialog" id="dlgForm">
+      <div class="dlg-h"><h2 id="dlgTitle">شروع گفتگو</h2><button class="x" type="button" id="dlgClose" aria-label="بستن">✕</button></div>
+      <div class="dlg-cols">
+        <fieldset><legend>انتخاب مهارت</legend><div class="skills" id="skills"></div></fieldset>
+        <div class="extra"><label for="notes">نکات تکمیلی</label><textarea id="notes" rows="6" placeholder="مثلاً: سطح من مبتدی است و روزی نیم ساعت وقت دارم."></textarea></div>
+      </div>
+      <div class="dlg-f"><button class="btn ghost" type="button" id="dlgCancel">انصراف</button><button class="btn" type="submit" id="dlgOk">شروع گفتگو</button></div>
+    </form>
+  </dialog>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
